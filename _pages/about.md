@@ -92,7 +92,7 @@ LL, Rajarshi Mukherjee, James M Robins. [On nearly assumption-free tests of nomi
 
 **_Statistical Methods for Randomized Experiments and Clinical Trials_**:
 
-Sihui Zhao, Xinbo Wang, Yongyong Ren, Hongyu Zhao, Hui Lu, LL. [Adjusting for Many Covariates in Randomized Clinical Trials with GLMs: Bias Reduction by Jackknife and Practical Guidance.](https://onlinelibrary.wiley.com/doi/10.1002/sim.70853) (2026). Statistics in Medicine, 45 (28-30): . ([https://arxiv.org/pdf/2609.13736](https://arxiv.org/pdf/2609.13736))
+Sihui Zhao, Xinbo Wang, Yongyong Ren, Hongyu Zhao, Hui Lu, LL. [Adjusting for Many Covariates in Randomized Clinical Trials with GLMs: Bias Reduction by Jackknife and Practical Guidance.](https://onlinelibrary.wiley.com/doi/10.1002/sim.70853) (2026). Statistics in Medicine, 45 (28-30): e70853. ([https://arxiv.org/pdf/2609.13736](https://arxiv.org/pdf/2609.13736))
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Replicating code and supplementary materials: [link](https://github.com/Cinbo-Wang/Simu_JASA).
 
