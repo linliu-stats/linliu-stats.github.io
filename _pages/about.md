@@ -60,10 +60,6 @@ Mei Dong, LL, Dingke Tang, Geoffrey Liu, Wei Xu, Linbo Wang. [Average Treatment 
 
 LL, Rajarshi Mukherjee, James M Robins. [On the asymptotic inadmissibility of double machine learning estimators under structure-agnostic models.](https://arxiv.org/pdf/2606.22391) Under submission.
 
-Sihui Zhao<sup>$</sup>, Xinbo Wang<sup>$</sup>, LL<sup>#</sup>, Xin Zhang. [Covariate Adjustment in Randomized Experiments Motivated by Higher-Order Influence Functions.](http://arxiv.org/abs/2411.08491) Conditionally accepted by Biometrics.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Replicating code and supplementary materials: [link](https://github.com/Cinbo-Wang/HOIF-Car).
-
 Xingyu Chen<sup>$</sup>, LL, Rajarshi Mukherjee. [Method-of-Moments Inference for GLMs and Doubly Robust Functionals under Proportional Asymptotics.](https://arxiv.org/pdf/2408.06103) Under review.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [software link](https://github.com/cxy0714/Method-of-Moments-Inference-for-GLMs).
@@ -92,7 +88,11 @@ LL, Rajarshi Mukherjee, James M Robins. [On nearly assumption-free tests of nomi
 
 **_Statistical Methods for Randomized Experiments and Clinical Trials_**:
 
-Sihui Zhao, Xinbo Wang, Yongyong Ren, Hongyu Zhao, Hui Lu, LL. [Adjusting for Many Covariates in Randomized Clinical Trials with GLMs: Bias Reduction by Jackknife and Practical Guidance.](https://onlinelibrary.wiley.com/doi/10.1002/sim.70853) (2026). Statistics in Medicine, 45 (28-30): e70853. ([https://arxiv.org/pdf/2609.13736](https://arxiv.org/pdf/2609.13736))
+Sihui Zhao<sup>$</sup>, Xinbo Wang<sup>$</sup>, LL<sup>#</sup>, Xin Zhang. [Covariate Adjustment in Randomized Experiments Motivated by Higher-Order Influence Functions.]() Conditionally accepted by Biometrics. ([arXiv: 2411.08491](http://arxiv.org/abs/2411.08491))
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Replicating code and supplementary materials: [link](https://github.com/Cinbo-Wang/HOIF-Car).
+
+Sihui Zhao, Xinbo Wang, Yongyong Ren, Hongyu Zhao, Hui Lu, LL. [Adjusting for Many Covariates in Randomized Clinical Trials with GLMs: Bias Reduction by Jackknife and Practical Guidance.](https://onlinelibrary.wiley.com/doi/10.1002/sim.70853) (2026). Statistics in Medicine, 45 (28-30): e70853. ([arXiv: 2609.13736](https://arxiv.org/pdf/2609.13736))
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Replicating code and supplementary materials: [link](https://github.com/Cinbo-Wang/Simu_JASA).
 
