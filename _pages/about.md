@@ -88,7 +88,7 @@ LL, Rajarshi Mukherjee, James M Robins. [On nearly assumption-free tests of nomi
 
 **_Statistical Methods for Randomized Experiments and Clinical Trials_**:
 
-Sihui Zhao<sup>$</sup>, Xinbo Wang<sup>$</sup>, LL<sup>#</sup>, Xin Zhang. [Covariate Adjustment in Randomized Experiments Motivated by Higher-Order Influence Functions.]() Conditionally accepted by Biometrics. ([arXiv: 2411.08491](http://arxiv.org/abs/2411.08491))
+Sihui Zhao<sup>$</sup>, Xinbo Wang<sup>$</sup>, LL<sup>#</sup>, Xin Zhang. [Covariate Adjustment in Randomized Experiments Motivated by Higher-Order Influence Functions.]() Conditionally accepted by Biometrics. ([arXiv: 2411.08491](https://arxiv.org/pdf/2411.08491))
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Replicating code and supplementary materials: [link](https://github.com/Cinbo-Wang/HOIF-Car).
 
