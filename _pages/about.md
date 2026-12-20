@@ -56,7 +56,7 @@ Lvfang Sun, Zhenhua Lin, LL. [On Rate-Optimal Estimation of Single-Index Féchet
 
 Yujia Gu, LL, Wei Ma. [Assumption-lean covariate adjustment under covariate adaptive randomization when p = o(n).](https://arxiv.org/pdf/2512.20046) Submitted.
 
-Mei Dong, LL, Dingke Tang, Geoffrey Liu, Wei Xu, Linbo Wang. [Average Treatment Effect Estimation with Non-binary Instrumental Variables.](https://arxiv.org/pdf/2510.14368) Under review.
+Mei Dong, LL, Dingke Tang, Geoffrey Liu, Wei Xu, Linbo Wang. [Average Treatment Effect Estimation with Non-binary Instrumental Variables.](https://arxiv.org/pdf/2510.14368) Major revision at Biometrika.
 
 LL, Rajarshi Mukherjee, James M Robins. [On the asymptotic inadmissibility of double machine learning estimators under structure-agnostic models.](https://arxiv.org/pdf/2606.22391) Under submission.
 
