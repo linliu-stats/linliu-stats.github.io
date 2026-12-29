@@ -12,7 +12,7 @@ I am an Assistant Professor at the [Institute of Natural Sciences (INS)](https:/
  
 I graduated from the [Department of Biostatistics](https://www.hsph.harvard.edu/biostatistics/) at [Harvard University](https://www.harvard.edu/) in 2018. My advisors are [Professor Franziska Michor](http://michorlab.dfci.harvard.edu/) and [Professor James M. Robins](https://www.hsph.harvard.edu/james-robins/). I am interested in nonparametric and semiparametric statistical theory, causal inference, and applying statistics to biological and physical sciences.
 
-I am also now interested in the philosophy of science (with a focus on causal and physical modeling). I also hope to become fluent in French.
+More recently, I started to get interested in the philosophy of science (with a focus on causal and physical modeling). I also hope to become fluent in French.
 
 I obtained my undergraduate degree from the [School of Life Sciences at Tongji University](https://life.tongji.edu.cn/lifeen/), under the supervision of [Professor Yong Zhang](https://zhanglab.tongji.edu.cn).
 
